@@ -88,6 +88,7 @@ jobs:
       with:
         vcpkgDirectory: '${{ runner.workspace }}/b/vcpkg'
         vcpkgJsonGlob: './${{inputs.CMAKE_PROJECT_DIR}}/vcpkg.json'
+        vcpkgConfigurationJsonGlob: './${{inputs.CMAKE_PROJECT_DIR}}/vcpkg-configuration.json'
 
     - name: Configure CMake
       shell: pwsh
